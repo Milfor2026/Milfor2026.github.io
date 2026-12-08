@@ -6,7 +6,7 @@
 // video_v (opcional): súbalo (2, 3…) al reemplazar un video ya publicado, para que los teléfonos no muestren el anterior.
 // Para agregar una opción: procese el afiche con procesar_fotos.py (nombre menuN) y copie un bloque.
 window.MILFOR_MENUS = [
- {num:1, img:"menu1c", w:1440, h:1681, lema:"Aroma de encanto", lema_en:"A touch of enchantment", platos:[
+ {num:1, img:"menu1d", w:861, h:1600, video:"cena1", lema:"Aroma de encanto", lema_en:"A touch of enchantment", platos:[
   ["Suprema de pollo en emulsión de maracuyá", "pechuga bañada en una salsa sedosa de maracuyá, de notas cítricas y tropicales.", "Chicken suprême in passion fruit emulsion", "breast coated in a silky passion fruit sauce with citrus and tropical notes."],
   ["Medallón de lomo de cerdo en reducción de vino y uvas", "suavemente glaseado, de sabor equilibrado entre lo dulce y lo intenso.", "Pork loin medallion in wine and grape reduction", "lightly glazed, with a balanced sweet and intense flavor."],
   ["Ensalada tropical", "hojas baby de lechuga y espinaca con mango, kiwi, fresa y melón, uvas pasas, finas láminas de queso y un sutil toque de crema.", "Tropical salad", "baby lettuce and spinach leaves with mango, kiwi, strawberry and melon, raisins, thin slices of cheese and a subtle touch of cream."],
