@@ -12,36 +12,36 @@ window.MILFOR_MENUS = [
   ["Ensalada tropical", "hojas baby de lechuga y espinaca con mango, kiwi, fresa y melón, uvas pasas, finas láminas de queso y un sutil toque de crema.", "Tropical salad", "baby lettuce and spinach leaves with mango, kiwi, strawberry and melon, raisins, thin slices of cheese and a subtle touch of cream."],
   ["Puré de papa artesanal", "de textura aterciopelada y presentación de la casa.", "Artisanal mashed potatoes", "with a velvety texture and house-style presentation."],
   ["Arroz perfumado al ajonjolí", "de acabado delicado y aroma tostado.", "Fragrant sesame rice", "with a delicate finish and a toasted aroma."]]},
- {num:2, img:"menu2v", w:1145, h:1374, lema:"Sabores que inspiran", lema_en:"Flavors that inspire", platos:[
-  ["Lomito de res en reducción de vino", "sellado a la perfección y bañado en una salsa intensa de aromas profundos.", "Beef tenderloin in wine reduction", "perfectly seared and coated in an intense, deeply aromatic sauce."],
-  ["Pollo thai relleno de verduras crocantes", "pechuga delicadamente especiada, de inspiración asiática y textura contrastante.", "Thai-style chicken stuffed with crisp vegetables", "delicately spiced chicken breast, Asian-inspired, with contrasting textures."],
-  ["Vegetales calientes salteados al ajillo", "salteados brevemente para conservar su color y frescura.", "Warm vegetables sautéed with garlic", "briefly sautéed to keep their color and freshness."],
+ {num:2, img:"menu2w", w:908, h:1600, video:"cena2", lema:"Sabores que inspiran", lema_en:"Flavors that inspire", platos:[
+  ["Lomito de res en salsa de vino", "sellado a la perfección y bañado en una salsa intensa de aromas profundos.", "Beef tenderloin in wine sauce", "perfectly seared and coated in an intense, deeply aromatic sauce."],
+  ["Pollo thai (relleno de verduras crocantes)", "pechuga delicadamente especiada, de inspiración asiática y textura contrastante.", "Thai-style chicken (stuffed with crisp vegetables)", "delicately spiced chicken breast, Asian-inspired, with contrasting textures."],
+  ["Verduras calientes", "salteadas brevemente para conservar su color y frescura.", "Warm vegetables", "briefly sautéed to keep their color and freshness."],
   ["Papa suprema", "cremosa y suave, de acabado aterciopelado.", "Papa suprema", "creamy and smooth, with a velvety finish."],
-  ["Arroz con almendras laminadas tostadas", "arroz blanco esponjoso con almendras laminadas y tostadas, fragante y ligeramente crujiente.", "Rice with toasted sliced almonds", "fluffy white rice with toasted sliced almonds, fragrant and lightly crunchy."]]},
- {num:3, img:"menu3d", w:1438, h:1776, lema:"Sabores que conectan", lema_en:"Flavors that connect", platos:[
-  ["Lomo de cerdo en reducción de uchuva y piña", "glaseado con una salsa agridulce de notas tropicales bien balanceadas.", "Pork loin in goldenberry and pineapple reduction", "glazed with a sweet-and-sour sauce with well-balanced tropical notes."],
-  ["Rollito de pollo relleno de espinaca", "bañado en una cremosa salsa de champiñones de aroma suave y envolvente.", "Spinach-stuffed chicken roulade", "topped with a creamy mushroom sauce with a soft, enveloping aroma."],
+  ["Arroz con almendras", "arroz blanco esponjoso con almendras laminadas y tostadas, fragante y ligeramente crujiente.", "Rice with almonds", "fluffy white rice with toasted sliced almonds, fragrant and lightly crunchy."]]},
+ {num:3, img:"menu3e", w:897, h:1600, video:"cena3", lema:"Sabores que conectan", lema_en:"Flavors that connect", platos:[
+  ["Lomo de cerdo en salsa de uchuva y piña", "glaseado con una salsa agridulce de notas tropicales bien balanceadas.", "Pork loin in goldenberry and pineapple sauce", "glazed with a sweet-and-sour sauce with well-balanced tropical notes."],
+  ["Pollo rollito con espinaca (salsa de champiñón)", "bañado en una cremosa salsa de champiñones de aroma suave y envolvente.", "Chicken roulade with spinach (mushroom sauce)", "topped with a creamy mushroom sauce with a soft, enveloping aroma."],
   ["Puré de papa criolla", "de textura sedosa y presentación cuidada.", "Papa criolla purée", "silky in texture, with a careful presentation."],
-  ["Ensalada Waldorf de la casa", "manzana fresca, apio crujiente, maní tostado y fresas, unidos por un aderezo cremoso.", "House Waldorf salad", "fresh apple, crisp celery, toasted peanuts and strawberries, brought together by a creamy dressing."],
+  ["Ensalada Waldorf", "manzana fresca, apio crujiente, maní tostado y fresas, unidos por un aderezo cremoso.", "Waldorf salad", "fresh apple, crisp celery, toasted peanuts and strawberries, brought together by a creamy dressing."],
   ["Arroz florentino", "aromatizado y de presentación refinada.", "Florentine rice", "aromatic, with a refined presentation."]]},
- {num:4, img:"menu4c", w:1122, h:1402, lema:"Sabores que impresionan", lema_en:"Flavors that impress", platos:[
-  ["Lomito de res estilo stroganoff", "en una salsa cremosa y aromática, de sabor profundo y envolvente.", "Beef tenderloin stroganoff", "in a creamy, aromatic sauce with a deep, rich flavor."],
-  ["Pechuga catalana rellena de pimentón asado y queso", "jugosa y terminada al gratín, con notas dulces y ahumadas.", "Catalan-style chicken breast stuffed with roasted red pepper and cheese", "juicy and finished au gratin, with sweet and smoky notes."],
-  ["Croquetas de papa con parmesano", "doradas y crujientes por fuera, suaves en su interior.", "Potato croquettes with parmesan", "golden and crisp outside, soft inside."],
+ {num:4, img:"menu4d", w:898, h:1600, video:"cena4", lema:"Sabores que impresionan", lema_en:"Flavors that impress", platos:[
+  ["Lomito de res stroganoff", "en una salsa cremosa y aromática, de sabor profundo y envolvente.", "Beef tenderloin stroganoff", "in a creamy, aromatic sauce with a deep, rich flavor."],
+  ["Pechuga catalana (pimentón asado y queso)", "jugosa y terminada al gratín, con notas dulces y ahumadas.", "Catalan-style chicken breast (roasted red pepper and cheese)", "juicy and finished au gratin, with sweet and smoky notes."],
+  ["Croqueta de papa con parmesano", "dorada y crujiente por fuera, suave en su interior.", "Potato croquette with parmesan", "golden and crisp outside, soft inside."],
   ["Vegetales salteados", "de temporada, salteados al punto para conservar su color, frescura y textura crujiente.", "Sautéed vegetables", "seasonal vegetables, sautéed just right to keep their color, freshness and crisp texture."],
-  ["Arroz perfumado al ajonjolí", "de acabado delicado y aroma tostado.", "Fragrant sesame rice", "with a delicate finish and a toasted aroma."]]},
+  ["Arroz al ajonjolí", "de acabado delicado y aroma tostado.", "Sesame rice", "with a delicate finish and a toasted aroma."]]},
  {num:5, img:"menu5d", w:900, h:1600, lema:"Sabores que sorprenden", lema_en:"Flavors that surprise", platos:[
-  ["Lomito de cerdo relleno en salsa de champiñones", "tierno y jugoso, de aroma profundo y textura cremosa.", "Stuffed pork tenderloin in mushroom sauce", "tender and juicy, with a deep aroma and a creamy texture."],
-  ["Cordon bleu con reducción de arándanos", "de cubierta dorada y crujiente, con un contraste frutal entre lo dulce y lo salado.", "Cordon bleu with cranberry reduction", "with a golden, crispy coating and a fruity sweet-and-savory contrast."],
+  ["Lomito de cerdo relleno en salsa de champiñón", "tierno y jugoso, de aroma profundo y textura cremosa.", "Stuffed pork tenderloin in mushroom sauce", "tender and juicy, with a deep aroma and a creamy texture."],
+  ["Cordon bleu con salsa de arándanos", "de cubierta dorada y crujiente, con un contraste frutal entre lo dulce y lo salado.", "Cordon bleu with cranberry sauce", "with a golden, crispy coating and a fruity sweet-and-savory contrast."],
   ["Espárragos salteados", "frescos, salteados al punto para conservar su color y firmeza.", "Sautéed asparagus", "fresh, sautéed just right to keep their color and firmness."],
   ["Arroz florentino", "aromatizado y de presentación refinada.", "Florentine rice", "aromatic, with a refined presentation."],
-  ["Papa pera decorada", "suave y cremosa, presentada con un toque artesanal.", "Decorated baby potatoes", "soft and creamy, served with an artisanal touch."]]},
+  ["Papa pera", "suave y cremosa, presentada con un toque artesanal.", "Baby potatoes", "soft and creamy, served with an artisanal touch."]]},
  {num:6, img:"menu6d", w:900, h:1600, lema:"Sabores que enamoran", lema_en:"Flavors to fall in love with", platos:[
   ["Suprema de pollo rellena de espinaca y pasas", "tierna y jugosa, con un agradable contraste de sabores dulces y frescos.", "Chicken suprême stuffed with spinach and raisins", "tender and juicy, with a pleasant contrast of sweet and fresh flavors."],
   ["Lomo de cerdo en salsa de vino tinto, albahaca y tomates secos", "brillantemente glaseado, aromático y sofisticado.", "Pork loin in red wine, basil and sun-dried tomato sauce", "beautifully glazed, aromatic and sophisticated."],
   ["Arroz perlado", "de grano definido, fragante y de textura suave.", "Pearl rice", "with well-defined grains, fragrant and soft in texture."],
   ["Ensalada siciliana", "mezcla de lechuga romana, tomates cherry, pimentón en julianas y perlas de mozzarella fresca, con un toque mediterráneo.", "Sicilian salad", "a mix of romaine lettuce, cherry tomatoes, julienned peppers and fresh mozzarella pearls, with a Mediterranean touch."],
-  ["Duquesas de papa gratinadas", "de superficie dorada e interior suave, de presentación refinada.", "Gratinéed duchess potatoes", "golden on the surface and soft inside, with a refined presentation."]]},
+  ["Duquesas de papa gratinada", "de superficie dorada e interior suave, de presentación refinada.", "Gratinéed duchess potatoes", "golden on the surface and soft inside, with a refined presentation."]]},
  {num:7, img:"menu7d", w:899, h:1600, lema:"Sabores con alma tropical", lema_en:"Flavors with a tropical soul", platos:[
   ["Lomo de cerdo hawaiano", "jugoso, con piña y especias tropicales y un glaseado suave.", "Hawaiian pork loin", "juicy, with pineapple and tropical spices and a gentle glaze."],
   ["Pollo a la naranja", "tierno y aromático, en una salsa de naranja de sabor cítrico y equilibrado.", "Orange chicken", "tender and aromatic, in an orange sauce with a balanced citrus flavor."],
@@ -53,12 +53,12 @@ window.MILFOR_MENUS = [
   ["Posta cartagenera", "tierna posta de res cocida lentamente, con la auténtica sazón de la costa caribeña y especias tradicionales.", "Cartagena-style beef (posta cartagenera)", "tender, slow-cooked beef with the authentic seasoning of the Caribbean coast and traditional spices."],
   ["Ensalada fresca de aguacate y maíz", "mezcla de lechugas, tomates cherry, maíz tierno y aguacate cremoso, con vinagreta de hierbas frescas.", "Fresh avocado and corn salad", "mixed lettuces, cherry tomatoes, sweet corn and creamy avocado, with a fresh-herb vinaigrette."],
   ["Arroz a elección", "arroz al perejil o arroz perfumado al ajonjolí, ideal para cualquier plato principal.", "Rice of your choice", "parsley rice or fragrant sesame rice, ideal for any main course."],
-  ["Puré de papa blanca", "suave y cremoso, con mantequilla y un toque de leche fresca.", "Mashed potatoes", "smooth and creamy, with butter and a touch of fresh milk."]]},
+  ["Puré de papa blanco", "suave y cremoso, con mantequilla y un toque de leche fresca.", "Mashed potatoes", "smooth and creamy, with butter and a touch of fresh milk."]]},
  {num:9, img:"menu9d", w:899, h:1600, lema:"Tradición con elegancia", lema_en:"Tradition with elegance", platos:[
   ["Medallones de res al oporto", "tiernos, cocidos al punto y bañados en una reducción de vino oporto con hierbas aromáticas que realzan su sabor intenso y elegante.", "Beef medallions in port wine", "tender, cooked just right and coated in a port wine reduction with aromatic herbs that enhance their rich, elegant flavor."],
   ["Salmón a la parrilla", "filete fresco marcado a la parrilla, de interior jugoso, terminado con limón y aceite de oliva virgen.", "Grilled salmon", "fresh fillet seared on the grill, juicy inside, finished with lemon and virgin olive oil."],
-  ["Vegetales de temporada salteados en aceite de oliva", "con una sazón suave que conserva su color y textura.", "Seasonal vegetables sautéed in olive oil", "with mild seasoning that keeps their color and texture."],
-  ["Puré de papa blanca", "suave y cremoso, con mantequilla y leche, perfecto para acompañar carnes y pescados.", "Mashed potatoes", "smooth and creamy, with butter and milk, perfect with meat and fish."]]},
+  ["Vegetales salteados", "de temporada, salteados en aceite de oliva, con una sazón suave que conserva su color y textura.", "Sautéed vegetables", "seasonal vegetables sautéed in olive oil, with mild seasoning that keeps their color and texture."],
+  ["Puré de papa blanco", "suave y cremoso, con mantequilla y leche, perfecto para acompañar carnes y pescados.", "Mashed potatoes", "smooth and creamy, with butter and milk, perfect with meat and fish."]]},
  {num:10, img:"menu10c", w:1086, h:1448, lema:"Sabores que dejan huella", lema_en:"Flavors that leave a mark", platos:[
   ["Pernil de cerdo en salsa de ciruela", "jugoso y dorado, con una tersa salsa de ciruelas en balance entre dulzor y acidez.", "Pork leg in plum sauce", "juicy and golden, with a smooth plum sauce balancing sweetness and acidity."],
   ["Pollo teriyaki", "pechuga marinada y glaseada en salsa teriyaki, de perfil dulce y salado con notas umami.", "Teriyaki chicken", "breast marinated and glazed in teriyaki sauce, sweet and savory with umami notes."],
@@ -68,14 +68,14 @@ window.MILFOR_MENUS = [
 ];
 // ===== MENÚ INFANTIL =====
 window.MILFOR_MENUS_INFANTIL = [
- {num:1, img:"infantil1d", w:900, h:1600, lema:"Crepes de pollo con papas a la francesa y ensalada tropical", lema_en:"Chicken crepes with french fries and tropical salad", platos:[
-  ["", "crepes rellenos de pollo tierno, con papas a la francesa doradas y crujientes y ensalada tropical en porción infantil.", "", "crepes filled with tender chicken, with golden, crispy french fries and a kid-size tropical salad."]]},
- {num:2, img:"infantil2e", w:898, h:1600, lema:"Croquetas de pollo con papas a la francesa y ensalada tropical", lema_en:"Chicken croquettes with french fries and tropical salad", platos:[
-  ["", "croquetas de pollo doradas y suaves en su interior, con papas a la francesa y ensalada tropical en porción infantil.", "", "golden chicken croquettes, soft inside, with french fries and a kid-size tropical salad."]]},
- {num:3, img:"infantil3e", w:897, h:1600, lema:"Pollo apanado con papas chips y fruta fresca", lema_en:"Breaded chicken with potato chips and fresh fruit", platos:[
-  ["", "de cubierta dorada y crujiente, acompañados de finas papas chips y fruta fresca de temporada.", "", "with a golden, crispy coating, served with thin potato chips and fresh seasonal fruit."]]},
- {num:4, img:"infantil4d", w:897, h:1600, lema:"Hamburguesa con papas a la francesa", lema_en:"Burger with french fries", platos:[
-  ["", "hamburguesa jugosa en pan suave con toppings selectos, acompañada de papas a la francesa doradas.", "", "a juicy burger on a soft bun with select toppings, served with golden french fries."]]}
+ {num:1, img:"infantil1d", w:900, h:1600, lema:"Crepes de pollo con papa a la francesa y ensalada tropical", lema_en:"Chicken crepes with french fries and tropical salad", platos:[
+  ["", "crepes rellenos de pollo tierno, con papa a la francesa dorada y crujiente y ensalada tropical en porción infantil.", "", "crepes filled with tender chicken, with golden, crispy french fries and a kid-size tropical salad."]]},
+ {num:2, img:"infantil2e", w:898, h:1600, lema:"Croquetas de pollo con papa a la francesa y ensalada tropical", lema_en:"Chicken croquettes with french fries and tropical salad", platos:[
+  ["", "croquetas de pollo doradas y suaves en su interior, con papa a la francesa y ensalada tropical en porción infantil.", "", "golden chicken croquettes, soft inside, with french fries and a kid-size tropical salad."]]},
+ {num:3, img:"infantil3e", w:897, h:1600, lema:"Pollo apanado con papa chip y fruta fresca", lema_en:"Breaded chicken with potato chips and fresh fruit", platos:[
+  ["", "de cubierta dorada y crujiente, acompañado de papa chip fina y fruta fresca de temporada.", "", "with a golden, crispy coating, served with thin potato chips and fresh seasonal fruit."]]},
+ {num:4, img:"infantil4d", w:897, h:1600, lema:"Hamburguesa con papa a la francesa y salsa de tomate", lema_en:"Burger with french fries and ketchup", platos:[
+  ["", "hamburguesa jugosa en pan suave con toppings selectos, acompañada de papa a la francesa dorada y salsa de tomate.", "", "a juicy burger on a soft bun with select toppings, served with golden french fries and ketchup."]]}
 ];
 // ===== ENTRADAS =====
 window.MILFOR_MENUS_ENTRADAS = [
@@ -87,6 +87,6 @@ window.MILFOR_MENUS_ENTRADAS = [
   ["", "pescado fresco marinado en limón, con cebolla morada, ají limo, cilantro y maíz tostado.", "", "fresh fish marinated in lime, with red onion, ají limo chili, cilantro and toasted corn."]]},
  {num:4, img:"entrada4c", w:896, h:1600, lema:"Ceviche de mango y camarón", lema_en:"Mango and shrimp ceviche", platos:[
   ["", "camarones frescos y mango dulce curados en jugo de limón, con un toque de ají.", "", "fresh shrimp and sweet mango cured in lime juice, with a touch of chili."]]},
- {num:5, img:"entrada5d", w:900, h:1600, lema:"Ceviche tropical (base a elección)", lema_en:"Tropical ceviche (base of your choice)", platos:[
-  ["", "pescado, camarón o mixto, curado en jugo de limón y acompañado de frutas tropicales.", "", "fish, shrimp or mixed, cured in lime juice and served with tropical fruit."]]}
+ {num:5, img:"entrada5d", w:900, h:1600, lema:"Ceviche mixto", lema_en:"Mixed ceviche", platos:[
+  ["", "pescado y camarón con mango, curados en jugo de limón y acompañados de frutas tropicales.", "", "fish and shrimp with mango, cured in lime juice and served with tropical fruit."]]}
 ];
